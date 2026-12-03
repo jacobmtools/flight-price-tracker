@@ -701,3 +701,4 @@ date,price,route,currency,price_level,typical_low,typical_high,airline
 2026-11-29 16:59,704,GYE-YYZ,CAD,high,370,520,COPA
 2026-12-01 07:03,703,GYE-YYZ,CAD,high,370,520,COPA
 2026-12-02 05:54,703,GYE-YYZ,CAD,high,370,520,COPA
+2026-12-03 10:22,432,GYE-YYZ,CAD,typical,390,530,COPA
