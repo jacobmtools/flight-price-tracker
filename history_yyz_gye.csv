@@ -703,3 +703,4 @@ date,price,route,currency,price_level,typical_low,typical_high,airline
 2026-12-02 05:55,435,YYZ-GYE,CAD,typical,310,540,United
 2026-12-03 10:22,590,YYZ-GYE,CAD,high,310,540,United
 2026-12-05 08:05,590,YYZ-GYE,CAD,high,315,540,United
+2026-12-05 17:18,590,YYZ-GYE,CAD,high,315,540,United
